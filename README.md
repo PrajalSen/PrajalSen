@@ -4,23 +4,31 @@
 
 ### IT Support • Networking • Automation • Building Things on the Side
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=650&lines=IT+Support+%7C+ServiceNow+%7C+Enterprise+Support;Cisco+Networking+%7C+VLANs+%7C+STP+%7C+Routing;Automation+%7C+Power+BI+%7C+Problem+Solving;Godot+%7C+GDScript+%7C+Android+Development;Always+Learning%2C+Building+%26+Improving+%F0%9F%9A%80" alt="Typing animation">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=700&lines=IT+Support+%7C+ServiceNow+%7C+Enterprise+Support;Cisco+Networking+%7C+VLANs+%7C+STP+%7C+Routing;Automation+%7C+Power+BI+%7C+Problem+Solving;Godot+%7C+GDScript+%7C+Android+Development;Always+Learning%2C+Building+%26+Improving+%F0%9F%9A%80" alt="Typing animation">
 
 <br>
+
+<!-- Social Links -->
 
 <a href="https://github.com/PrajalSen">
   <img src="https://img.shields.io/badge/GitHub-PrajalSen-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
-<a href="YOUR-LINKEDIN-HERE">
+<a href="https://www.linkedin.com/in/prajal-sen/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
-<a href="mailto:YOUR-EMAIL-HERE">
+<a href="mailto:senprajal@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
 <br><br>
 
+<!-- Profile Views — Display Only -->
+
 <img src="https://komarev.com/ghpvc/?username=PrajalSen&style=for-the-badge&color=2F81F7&label=PROFILE+VIEWS" alt="Profile views">
+
+<br><br>
+
+⭐ **Welcome to my GitHub — where I learn, build, experiment, and improve.**
 
 </div>
 
@@ -80,14 +88,29 @@ I'm an IT professional who enjoys solving technical problems, learning networkin
 </tr>
 
 <tr>
-<td>🎮 <a href="https://github.com/PrajalSen/My-godot-game"><b>My Godot Game</b></a></td>
-<td>A shooter game built from scratch using Godot and GDScript.</td>
+<td>
+🎮
+<a href="https://github.com/PrajalSen/My-godot-game">
+<b>My Godot Game</b>
+</a>
+</td>
+<td>
+A shooter game built from scratch using Godot and GDScript.
+</td>
 </tr>
 
 <tr>
-<td>📊 <a href="https://github.com/PrajalSen/PowerBi-Dashboard"><b>Power BI Dashboard</b></a></td>
-<td>Interactive HR dashboard covering headcount, salary, departments, average age, and attrition.</td>
+<td>
+📊
+<a href="https://github.com/PrajalSen/PowerBi-Dashboard">
+<b>Power BI Dashboard</b>
+</a>
+</td>
+<td>
+Interactive HR dashboard covering headcount, salary, departments, average age, and attrition.
+</td>
 </tr>
+
 </table>
 
 <p align="center">
@@ -105,11 +128,11 @@ I'm an IT professional who enjoys solving technical problems, learning networkin
 | VLANs & Trunking | Android App Development |
 | STP / RSTP / PVST+ | Automation |
 | EtherChannel | Project Building |
-| Inter-VLAN Routing |  |
-| DHCP & NAT / PAT |  |
-| ACLs |  |
-| OSPF |  |
-| BGP |  |
+| Inter-VLAN Routing | |
+| DHCP & NAT / PAT | |
+| ACLs | |
+| OSPF | |
+| BGP | |
 
 </div>
 
@@ -125,6 +148,16 @@ I'm an IT professional who enjoys solving technical problems, learning networkin
 
 ---
 
+## 💡 What I'm Working Toward
+
+I'm continuously building my skills across **IT support, networking, automation, data visualization, and software development**.
+
+My goal is to combine practical troubleshooting experience with strong networking fundamentals and hands-on project development.
+
+> **Learn the concept → Build the lab → Solve the problem → Build something useful.**
+
+---
+
 ## 🤝 Let's Connect
 
 I'm interested in **IT support, networking, systems, automation, and technical opportunities**.
@@ -133,10 +166,11 @@ If you're working on something interesting or simply want to talk tech, feel fre
 
 <div align="center">
 
-<a href="YOUR-LINKEDIN-HERE">
+<a href="https://www.linkedin.com/in/prajal-sen/">
   <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
-<a href="mailto:YOUR-EMAIL-HERE">
+
+<a href="mailto:senprajal@gmail.com">
   <img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
 
@@ -146,6 +180,6 @@ If you're working on something interesting or simply want to talk tech, feel fre
 
 <br>
 
-**Learn. Build. Break. Fix. Repeat. 🚀**
+### 🚀 Learn. Build. Break. Fix. Repeat.
 
 </div>
