@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 190" width="900" height="190" role="img" aria-label="Learn. Build. Break. Fix. Repeat.">
+<style>.f{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}.float{animation:fl 3s ease-in-out infinite}@keyframes fl{50%{transform:translateY(-8px)}}
+.blink{animation:bk 4s infinite;transform-origin:60px 57px}@keyframes bk{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+.wave{animation:wv 1.4s ease-in-out infinite;transform-origin:84px 106px}@keyframes wv{50%{transform:rotate(16deg)}}
+.blip{animation:bp 1.6s ease-in-out infinite}@keyframes bp{50%{opacity:.35}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="190" rx="16" fill="#0d1117"/><rect x=".75" y=".75" width="898.5" height="188.5" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/><g transform="translate(60,20) scale(1)"><g class="float">
+<line x1="60" y1="8" x2="60" y2="28" stroke="#8b949e" stroke-width="4"/><circle class="blip" cx="60" cy="8" r="7" fill="#3fb950"/>
+<rect x="18" y="28" width="84" height="66" rx="22" fill="#2f81f7"/><rect x="28" y="40" width="64" height="40" rx="14" fill="#0d1117"/>
+<g class="blink" fill="#79c0ff"><circle cx="46" cy="57" r="6"/><circle cx="74" cy="57" r="6"/></g>
+<path d="M50 69 Q60 76 70 69" fill="none" stroke="#79c0ff" stroke-width="3" stroke-linecap="round"/>
+<path d="M18 52 Q18 14 60 18" fill="none" stroke="#f2cc60" stroke-width="5"/><rect x="10" y="50" width="12" height="24" rx="5" fill="#f2cc60"/>
+<rect x="34" y="98" width="52" height="42" rx="14" fill="#1f6feb"/><circle class="blip" cx="60" cy="118" r="7" fill="#f2cc60"/>
+<path d="M36 106 Q18 112 18 130" fill="none" stroke="#2f81f7" stroke-width="10" stroke-linecap="round"/>
+<g class="wave"><path d="M84 106 Q108 102 110 80" fill="none" stroke="#2f81f7" stroke-width="10" stroke-linecap="round"/><circle cx="110" cy="76" r="9" fill="#79c0ff"/></g>
+</g></g><text class="f" x="520" y="92" text-anchor="middle" font-size="30" font-weight="800" fill="#f0f6fc">Learn. Build. Break. Fix. Repeat.</text><text class="m" x="520" y="128" text-anchor="middle" font-size="14" fill="#8b949e">ticket status: open to opportunities</text>
+</svg>

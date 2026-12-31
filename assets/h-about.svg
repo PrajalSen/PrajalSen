@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 56" width="900" height="56" role="img" aria-label="About me">
+<style>.f{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}.m{font-family:'SFMono-Regular',Consolas,'Liberation Mono',monospace}.flow{animation:fw 1s linear infinite}@keyframes fw{to{stroke-dashoffset:-14}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect width="900" height="56" rx="16" fill="#0d1117"/><rect x=".75" y=".75" width="898.5" height="54.5" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/><text class="m" x="24" y="35" font-size="16" fill="#3fb950">01</text><text class="f" x="62" y="36" font-size="22" font-weight="700" fill="#f0f6fc">About me</text><path d="M260 28H870" stroke="#30363d" stroke-width="2" stroke-dasharray="6 8" class="flow"/><rect y="23" width="28" height="10" rx="5" fill="#2f81f7"><animate attributeName="x" values="260;842" dur="3.5s" repeatCount="indefinite"/></rect>
+</svg>
